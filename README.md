@@ -126,14 +126,14 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/akmet777">
-        <img src="https://i.pinimg.com/736x/d7/2a/31/d72a31a01d7482119b97aa4d38f539c7.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
+        <img src="https://images.weserv.nl/?url=i.pinimg.com/736x/d7/2a/31/d72a31a01d7482119b97aa4d38f539c7.jpg&w=600&h=400&fit=cover&a=center" width="100%" alt="F1 Racing" />
       </a>
       <br/>
       <sub><b>Full Throttle</b> • <i>"Hope is not a strategy."</i></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/akmet777">
-        <img src="https://i.pinimg.com/736x/ac/da/22/acda221d21fc0594cb2219e95ecae635.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
+        <img src="https://images.weserv.nl/?url=i.pinimg.com/736x/ac/da/22/acda221d21fc0594cb2219e95ecae635.jpg&w=600&h=400&fit=cover&a=center" width="100%" alt="Fight Club" />
       </a>
       <br/>
       <sub><b>Project Mayhem</b> • <i>"Lose everything to gain anything."</i></sub>
@@ -142,14 +142,14 @@
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/akmet777">
-        <img src="https://i.pinimg.com/736x/79/9b/05/799b059a5e2321862e60cade063c9765.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
+        <img src="https://images.weserv.nl/?url=i.pinimg.com/736x/79/9b/05/799b059a5e2321862e60cade063c9765.jpg&w=600&h=400&fit=cover&a=center" width="100%" alt="Lock In" />
       </a>
       <br/>
       <sub><b>Lock In</b> • <i>"Decide your own worth."</i></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/akmet777">
-        <img src="https://i.pinimg.com/1200x/b4/51/bf/b451bf9ccaa161e0fe79551246a3189b.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
+        <img src="https://images.weserv.nl/?url=i.pinimg.com/1200x/b4/51/bf/b451bf9ccaa161e0fe79551246a3189b.jpg&w=600&h=400&fit=cover&a=center" width="100%" alt="Space Vision" />
       </a>
       <br/>
       <sub><b>Beyond Horizons</b> • <i>"To infinity and beyond."</i></sub>
