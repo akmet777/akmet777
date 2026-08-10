@@ -3,7 +3,7 @@
 <!-- MINIMALIST TYPING HEADER -->
 <br/>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=500&size=20&pause=1000&color=F75C03&center=true&vCenter=true&width=500&lines=Full-Stack+%26+Mobile+Software+Engineer;Building+AI-Powered+Platforms;%22Hope+is+not+a+strategy.%22" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=500&size=20&pause=1000&center=true&vCenter=true&width=500&lines=Full-Stack+%26+Mobile+Software+Engineer;Building+AI-Powered+Platforms;%22Hope+is+not+a+strategy.%22" alt="Typing SVG" />
 </a>
 
 <!-- SOCIAL BADGES -->
