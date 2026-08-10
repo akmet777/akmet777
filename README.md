@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,24&height=220&section=header&text=Temuulen%20Norovpel&fontSize=60&fontColor=ffffff&animation=twinkling" width="100%" />
+<!-- HEADER BANNER (RUBIK FONT + DARK GRADIENT) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,24&height=220&section=header&text=Temuulen%20Norovpel&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=twinkling&fontFamily=Rubik" width="100%" />
 
 <!-- ANIMATED TYPING HEADER -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C03&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+Software+Engineer;Flutter+%2B+Next.js+%2B+Node.js+%2B+Java;Building+AI-Powered+Platforms;%22Hope+is+not+a+strategy.%22;Grinding+Code+%26+Shipping+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Rubik&weight=600&size=24&pause=1000&color=F75C03&center=true&vCenter=true&width=600&lines=Full-Stack+%26+Mobile+Software+Engineer;Flutter+%2B+Next.js+%2B+Node.js+%2B+Java;Building+AI-Powered+Platforms;%22Hope+is+not+a+strategy.%22;Grinding+Code+%26+Shipping+Products" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -54,12 +54,7 @@
 
 ## 🎬 Mindset, Anime & Cinematic Philosophy
 
-<!-- DYNAMIC ROTATING MOVIE QUOTE WIDGET -->
-<p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?category=movies&theme=tokyonight&author=true" alt="Daily Movie Quote" />
-</p>
-
-<!-- ALL 9 CUSTOM QUOTES GRID -->
+<!-- 9 CUSTOM QUOTES GRID -->
 <table>
   <tr>
     <td width="50%" align="center">
@@ -130,15 +125,15 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="https://i.pinimg.com/736x/d7/2a/31/d72a31a01d7482119b97aa4d38f539c7.jpg"/>
+      <a href="https://github.com/akmet777">
+        <img src="https://i.pinimg.com/736x/d7/2a/31/d72a31a01d7482119b97aa4d38f539c7.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
       </a>
       <br/>
       <sub><b>Full Throttle</b> • <i>"Hope is not a strategy."</i></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="https://i.pinimg.com/736x/ac/da/22/acda221d21fc0594cb2219e95ecae635.jpg"/>
+      <a href="https://github.com/akmet777">
+        <img src="https://i.pinimg.com/736x/ac/da/22/acda221d21fc0594cb2219e95ecae635.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
       </a>
       <br/>
       <sub><b>Project Mayhem</b> • <i>"Lose everything to gain anything."</i></sub>
@@ -146,15 +141,15 @@
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="https://i.pinimg.com/736x/79/9b/05/799b059a5e2321862e60cade063c9765.jpg"/>
+      <a href="https://github.com/akmet777">
+        <img src="https://i.pinimg.com/736x/79/9b/05/799b059a5e2321862e60cade063c9765.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
       </a>
       <br/>
       <sub><b>Lock In</b> • <i>"Decide your own worth."</i></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/YOUR_GITHUB_USERNAME">
-        <img src="https://i.pinimg.com/1200x/b4/51/bf/b451bf9ccaa161e0fe79551246a3189b.jpg"/>
+      <a href="https://github.com/akmet777">
+        <img src="https://i.pinimg.com/1200x/b4/51/bf/b451bf9ccaa161e0fe79551246a3189b.jpg" width="100%" height="280" style="object-fit: cover; object-position: center; border-radius: 12px; display: block;" />
       </a>
       <br/>
       <sub><b>Beyond Horizons</b> • <i>"To infinity and beyond."</i></sub>
